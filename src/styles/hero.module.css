@@ -1,0 +1,100 @@
+.heroContainer {
+  width: 100%;
+  height: 100vh;
+  background-color: #000;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* --- CAPA DE TEXTO (ESTADOS) --- */
+.textWrapper {
+  position: absolute;
+  z-index: 20;
+  text-align: center;
+  transition: all 1.2s cubic-bezier(0.65, 0, 0.35, 1); /* Curva suave tipo cámara */
+  width: 100%;
+}
+
+/* Estado 1: Centro de pantalla al cargar */
+.initial {
+  transform: translateY(0) scale(1);
+  opacity: 1;
+}
+
+/* Estado 2 y 3: Subida tipo Header */
+.moving, .final {
+  transform: translateY(-35vh) scale(0.7); /* Sube y se achica al 70% */
+}
+
+/* Reducción de opacidad al final para dar paso al video */
+.final {
+  opacity: 0.6;
+}
+
+.title {
+  font-size: clamp(3rem, 10vw, 8rem);
+  font-weight: 900;
+  color: #fff;
+  margin: 0;
+  letter-spacing: -2px;
+}
+
+.slogan {
+  font-size: clamp(1rem, 2vw, 1.5rem);
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 5px;
+  margin-top: 10px;
+}
+
+/* --- CONTENEDOR DE VIDEO 16:9 --- */
+.videoContainer {
+  width: 100%;
+  max-width: 1920px; /* Tu resolución nativa */
+  aspect-ratio: 16 / 9; /* Mantiene la proporción siempre */
+  position: relative;
+  opacity: 0; /* Empieza invisible */
+  transform: translateY(20px); /* Ligero desplazamiento inicial */
+  transition: opacity 1.5s ease, transform 1.5s ease;
+  z-index: 10;
+  margin-top: 10vh; /* Espacio para que no choque con el texto-header */
+}
+
+/* Clase que activa el Fade In desde JS */
+.fadeIn {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.videoElement {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Asegura que llene el 16:9 sin bordes */
+  border: 1px solid rgba(255, 255, 255, 0.05); /* Toque premium */
+}
+
+.videoOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.8) 0%, transparent 40%, transparent 100%);
+  pointer-events: none;
+}
+
+/* --- RESPONSIVE MÓVIL --- */
+@media (max-width: 768px) {
+  .videoContainer {
+    width: 95%; /* Un poco de aire a los lados en móvil */
+    margin-top: 5vh;
+  }
+  
+  .moving, .final {
+    transform: translateY(-30vh) scale(0.6); /* Sube un poco menos en móvil */
+  }
+}

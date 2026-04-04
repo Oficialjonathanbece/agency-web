@@ -1,0 +1,92 @@
+.footer {
+  background-color: #000;
+  color: #fff;
+  padding: 80px 10%;
+  border-top: 1px solid #333;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+
+.topSection {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.brandInfo {
+  flex: 1;
+  min-width: 280px; /* Evita que se comprima demasiado */
+}
+
+.brandInfo h2 {
+  font-size: clamp(1.5rem, 5vw, 2.5rem);
+  font-weight: 900;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+}
+
+.brandInfo p {
+  color: #888;
+  line-height: 1.6;
+  max-width: 350px;
+}
+
+.linksGrid {
+ display: grid;
+  /* En móvil 2 columnas, en desktop 4 o las que necesites */
+  grid-template-columns: repeat(2, 1fr); 
+  gap: 20px;
+}
+
+.link {
+  color: #999;
+  text-decoration: none;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  transition: color 0.3s ease;
+}
+
+.link:hover {
+  color: #facc15;
+  transform: translateX(5px);
+}
+
+.bottomSection {
+  padding-top: 40px;
+  border-top: 1px solid #1a1a1a;
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.75rem;
+  color: #666;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* --- AJUSTES PARA MÓVIL --- */
+@media (max-width: 768px) {
+  .footer {
+    padding: 60px 5%; /* Menos margen lateral en celulares */
+  }
+
+  .topSection {
+    flex-direction: column; /* Todo uno debajo del otro */
+  }
+
+  .linksGrid {
+    width: 100%;
+    grid-template-columns: 1fr 1fr; /* Mantenemos 2 columnas */
+  }
+
+  .bottomSection {
+    flex-direction: column;
+    text-align: center;
+  }
+}

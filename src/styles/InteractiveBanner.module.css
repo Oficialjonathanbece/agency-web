@@ -1,0 +1,122 @@
+.section {
+  padding: 80px 0;
+  background-color: #000;
+  overflow: hidden;
+  cursor: pointer;
+  position: relative;
+  width: 100%;
+}
+
+.link {
+  text-decoration: none;
+  display: block;
+  width: 100%;
+}
+
+/* --- EFECTO DE LA PALABRA CENTRAL --- */
+.mainWordContainer {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 180px; /* Altura controlada */
+  width: 100%;
+  overflow: hidden; /* Mantiene las "ghostWords" dentro de su área */
+}
+
+.word {
+  font-size: clamp(3rem, 12vw, 8rem); /* Reducimos un poco el máximo */
+  font-weight: 900;
+  text-transform: uppercase;
+  transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  position: relative;
+  z-index: 5;
+  color: #facc15;
+  text-align: center;
+  margin: 0;
+}
+
+/* Efecto Hover: De Relleno a Contorno */
+.link:hover .word {
+  color: transparent;
+  -webkit-text-stroke: 1px #facc15;
+}
+
+/* Palabras que se desplazan a los lados */
+.ghostWord {
+  font-size: clamp(3rem, 12vw, 8rem);
+  font-weight: 900;
+  text-transform: uppercase;
+  position: absolute;
+  opacity: 0;
+  transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+  color: rgba(255, 255, 255, 0.1);
+  z-index: 1;
+  white-space: nowrap;
+}
+
+.link:hover .left {
+  opacity: 1;
+  transform: translateY(-50px);
+}
+
+.link:hover .right {
+  opacity: 1;
+  transform: translateY(-50px);
+}
+
+/* --- BANNER LOOP (MARQUEE) --- */
+.marqueeContainer {
+  margin-top: 30px;
+  background: #facc15;
+  padding: 12px 0;
+  display: flex;
+  overflow: hidden;
+  white-space: nowrap;
+  width: 100%;
+}
+
+.marqueeContent {
+  display: flex;
+  animation: scrollLoop 25s linear infinite;
+}
+
+.marqueeText {
+  font-size: clamp(0.9rem, 2vw, 1.2rem);
+  font-weight: 800;
+  color: #000;
+  text-transform: uppercase;
+  padding-right: 40px;
+  white-space: nowrap;
+}
+
+@keyframes scrollLoop {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* --- MEDIA QUERIES PARA MÓVIL (EL SALVAVIDAS) --- */
+@media (max-width: 768px) {
+  .section {
+    padding: 60px 0;
+  }
+
+  .mainWordContainer {
+    height: 120px;
+  }
+
+  /* En móvil el desplazamiento debe ser menor para no salir de pantalla */
+  .link:hover .left {
+    opacity: 0.5;
+    transform: translateY(-20px);
+  }
+
+  .link:hover .right {
+    opacity: 0.5;
+    transform: translateY(-30px);
+  }
+
+  .marqueeText {
+    padding-right: 20px;
+  }
+}
