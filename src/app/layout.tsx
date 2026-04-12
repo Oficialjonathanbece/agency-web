@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "../styles/globals.css"; // Importamos Tailwind y resets de CSS
-import Preloader from "../components/preloader"; // Nuestro componente de carga
+import Preloader from "../components/cargando/preloader"; // Nuestro componente de carga
+import { Providers } from "@/components/proveedores/Providers";
 
 export const metadata: Metadata = {
   title: "Oforce",
@@ -19,9 +20,9 @@ export default function RootLayout({
         <Preloader />
         
         {/* El contenido de cada página se renderiza aquí */}
-        <main>
+        <Providers>
           {children}
-        </main>
+        </Providers>
       </body>
     </html>
   );

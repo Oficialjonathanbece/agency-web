@@ -1,0 +1,196 @@
+.main {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 5%;
+}
+
+.contentWrapper {
+  width: 100%;
+  max-width: 800px; /* Un poco más ancho que el form para dar aire */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.header {
+  margin-bottom: -10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+.logo {
+  width: 80px; /* Tamaño elegante para página interna */
+  height: auto;
+  margin-bottom: 30px;
+  transition: transform 0.3s ease;
+}
+
+.logo:hover {
+  transform: scale(1.05);
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: -0.05em;
+  background: linear-gradient(to right, #f97316, #dc2626); /* orange-500 to red-600 */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin: 0;
+}
+
+
+.titleWrapper {
+  flex: 1;
+  text-align: center;
+}
+
+.subtitle {
+  color: #a1a1aa; /* zinc-400 */
+  margin-top: 0.5rem;
+  font-size: 1.125rem;
+}
+
+.title {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 900;
+  color: #ffffff;
+  letter-spacing: -1px;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  color: #888;
+  max-width: 500px;
+  line-height: 1.6;
+}
+
+.formSection {
+  width: 100%;
+  animation: slideUp 0.8s ease-out;
+}
+
+.container {
+  width: 100%;
+  padding: 100px 5%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #000; /* Fondo negro profundo */
+}
+
+.form {
+  width: 100%;
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background: rgba(255, 255, 255, 0.03); /* Efecto cristal muy sutil */
+  padding: 40px;
+  border-radius: 15px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.input, .select, .textarea {
+  width: 100%;
+  padding: 15px;
+  background-color: #111;
+  border: 1px solid #222;
+  border-radius: 8px;
+  color: #fff;
+  font-family: inherit;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.input:focus, .select:focus, .textarea:focus {
+  border-color: #facc15; /* Tu amarillo de marca */
+  background-color: #1a1a1a;
+}
+
+.textarea {
+  min-height: 150px;
+  resize: vertical;
+}
+
+.select {
+  cursor: pointer;
+  appearance: none; /* Elimina el estilo por defecto del navegador */
+}
+
+.button {
+  padding: 18px;
+  background-color: #facc15;
+  color: #000;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.3s ease;
+}
+
+.button:hover {
+  background-color: #eab308;
+  transform: translateY(-2px);
+}
+
+.button:disabled {
+  background-color: #555;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.success {
+  color: #facc15;
+  text-align: center;
+  font-weight: 500;
+  margin-top: 15px;
+  animation: fadeIn 0.5s ease;
+}
+
+.error {
+  color: #ff4444;
+  text-align: center;
+  font-weight: 500;
+  margin-top: 15px;
+}
+
+/* Animación de entrada suave para el formulario */
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 768px) {
+  .main {
+    padding: 40px 20px;
+    align-items: flex-start; /* En móvil es mejor que empiece arriba */
+  }
+
+  .title {
+    font-size: 2rem;
+  }
+  
+  .logo {
+    width: 60px;
+  }
+}

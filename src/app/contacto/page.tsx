@@ -1,5 +1,5 @@
-import ContactForm from "@/components/ContactForm";
-import styles from "@/styles/ContactPage.module.css";
+import ContactForm from "@/components/formularios/ContactForm";
+import styles from "@/styles/formularios/ContactPage.module.css";
 import Link from "next/link";
 
 export default function ContactoPage() {
@@ -13,14 +13,21 @@ export default function ContactoPage() {
           <Link href="/">
             <img 
               src="/logos/logo-principal.png" 
-              alt="Jonathan Bece Logo" 
+              alt="Logo Oforce" 
               className={styles.logo} 
             />
           </Link>
+          </header>
           
-        <h1>TRABAJEMOS JUNTOS</h1>
-        <p>Cuéntame sobre tu visión y hagamos que tu marca crezca.</p>
-       </header> 
+
+      {/* Título de la página debajo del Header centrado */}
+        <div className="text-center py-12">
+          <h1 className={styles.title} style={{ display: 'block', fontSize: '3.5rem' }}>
+            TRABAJEMOS JUNTOS
+          </h1>
+          <p className={styles.subtitle}>Cuéntame sobre tu visión y hagamos que tu marca crezca.</p>
+        </div>  
+        
       
       
       {/* Formulario Centrado */}

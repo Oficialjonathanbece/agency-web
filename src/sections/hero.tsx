@@ -48,11 +48,14 @@ export default function Hero() {
           src={HERO_CONTENT.videoUrl}
           muted
           autoPlay
+          poster={HERO_CONTENT.posterUrl}
           loop
           playsInline
           onCanPlayThrough={handleVideoLoad}
-          className={styles.videoElement}
-        />
+          className={styles.videoElement}>  
+          <source src={HERO_CONTENT.videoUrl} type="video/mp4" />
+        Tu navegador no soporta videos.
+        </video>
         {/* Overlay para asegurar legibilidad del texto */}
         <div className={styles.videoOverlay} />
       </div>

@@ -1,0 +1,101 @@
+.mainContainer {
+  min-height: 100vh;
+  background-color: #000000;
+  color: #ffffff;
+  font-family: sans-serif;
+}
+
+.headerSection {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background-color: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(15px);
+  padding: 1.5rem 1rem; /* Un poco más de espacio vertical */
+  border-bottom: 1px solid #27272a;
+  transition: background-color 0.3s ease;
+}
+
+.headerContent {
+  max-width: 800px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column; /* Mantiene el orden de arriba hacia abajo */
+  align-items: center;    /* Centra horizontalmente */
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+
+.title {
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: -0.05em;
+  background: linear-gradient(to right, #f97316, #dc2626); /* orange-500 to red-600 */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin: 0;
+}
+
+
+.titleWrapper {
+  flex: 1;
+  text-align: center;
+}
+
+.subtitle {
+  color: #a1a1aa; /* zinc-400 */
+  margin-top: 0.5rem;
+  font-size: 1.125rem;
+}
+
+.authBadge {
+  display: flex;
+  flex-direction: column; /* Para que dentro del badge también se apile todo */
+  align-items: center;
+  background-color: transparent;
+}
+
+.feedSection {
+  padding-inline: 1.5rem;
+}
+
+.footer {
+  padding: 5rem 0;
+  text-align: center;
+  color: #52525b; /* zinc-600 */
+  border-top: 1px solid #18181b; /* zinc-900 */
+}
+
+/* Contenedor para alinear el logo */
+.logoContainer {
+  display: flex;
+  justify-content: center;
+  grid-column: 2;
+}
+
+/* El logo propiamente dicho */
+.logo {
+  height: 65px; /* Ajusta esto según el tamaño de tu logo */
+  width: auto;
+  transition: transform 0.3s ease;
+}
+
+.logo:hover {
+  transform: scale(1.05)rotate(2deg); /* Pequeño efecto al pasar el mouse */
+}
+
+
+.authBadge button {
+  font-size: 0.75rem !important; /* Más pequeño */
+  padding: 0.4rem 1rem !important;
+  opacity: 0.8;
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+  text-align: center;
+}
+
+.authBadge button:hover {
+  opacity: 1;
+}

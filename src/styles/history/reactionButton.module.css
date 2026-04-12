@@ -1,0 +1,37 @@
+.reactionBtn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: #18181b; /* zinc-900 */
+  color: #ffffff;
+  padding: 0.5rem 1rem;
+  border-radius: 9999px; /* Rounded-full */
+  border: 1px solid #27272a; /* zinc-800 */
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.reactionBtn:hover {
+  background-color: #27272a;
+  border-color: #f97316; /* orange-500 */
+  box-shadow: 0 0 15px rgba(249, 115, 22, 0.2);
+  transform: translateY(-2px);
+}
+
+.reactionBtn:active {
+  transform: scale(0.95);
+}
+
+.emoji {
+  font-size: 1.1rem;
+}
+
+.count {
+  color: #a1a1aa; /* zinc-400 */
+}
+
+.reactionBtn:hover .count {
+  color: #ffffff;
+}
