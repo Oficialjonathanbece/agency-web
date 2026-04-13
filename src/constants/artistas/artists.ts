@@ -8,26 +8,48 @@ export interface Artist {
 export const ARTISTS_DATA: Artist[] = [
   { 
     id: 1, 
-    name: "ARTISTA ALPHA", 
+    name: "BANNER PUBLICITARIO", 
     subtitle: "Producción Audiovisual • 2024",
-    imageUrl: "/marcas/Mesadetrabajo1.png" 
+    imageUrl: "/logos/logo-principal.png" 
   },
   { 
     id: 2, 
-    name: "MARCA BETA", 
+    name: "BANNER PUBLICITARIO", 
     subtitle: "E-commerce & Branding",
-    imageUrl: "/marcas/Mesadetrabajo2.png" 
+    imageUrl: "/logos/logo-principal.png" 
   },
   { 
     id: 3, 
-    name: "PROYECTO GAMMA", 
+    name: "BANNER PUBLICITARIO", 
     subtitle: "Motion Graphics Editor",
-    imageUrl: "/marcas/Mesadetrabajo3.png" 
+    imageUrl: "/logos/logo-principal.png" 
   },
     { 
     id: 4, 
-    name: "PROYECTO GAMMA", 
+    name: "BANNER PUBLICITARIO", 
     subtitle: "Motion Graphics Editor",
-    imageUrl: "/marcas/Mesadetrabajo4.png" 
-  }
+    imageUrl: "/logos/logo-principal.png" 
+  },
+
+    { 
+    id: 5, 
+    name: "BANNER PUBLICITARIO", 
+    subtitle: "Motion Graphics Editor",
+    imageUrl: "/logos/logo-principal.png" 
+  },
+
+    { 
+    id: 6, 
+    name: "BANNER PUBLICITARIO", 
+    subtitle: "Motion Graphics Editor",
+    imageUrl: "/logos/logo-principal.png" 
+  },  
+
+    { 
+    id: 7, 
+    name: "BANNER PUBLICITARIO", 
+    subtitle: "Motion Graphics Editor",
+    imageUrl: "/logos/logo-principal.png" 
+  },
+
 ];

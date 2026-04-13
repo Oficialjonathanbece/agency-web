@@ -5,9 +5,9 @@ import Footer from "../sections/footer/Footer";
 import TextTransition from "../components/texto/TextTransition";
 import { TRANSITIONS } from "../constants/texto/transitions";
 import InteractiveBanner from "../components/baner/InteractiveBanner";
-import ArtistShowcase from "../components/artistas/ArtistShowcase";
+import ArtistShowcase from "../components/artistas/CircullarArt";
 import { BANNERS } from "../constants/baner/banener";
-import AuthButton from "@/components/auth/AuthButton";
+import AuthButton from "@/components/usuario/AuthButton";
 
 export default function Home() {
   return (

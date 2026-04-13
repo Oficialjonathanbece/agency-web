@@ -3,6 +3,7 @@ export interface Service {
   title: string;
   description: string;
   tag: string;
+  url?: string; // Para servicios que tengan una URL específica (como la tienda virtual)
   whatsappMessage: string; // Ya lo dejamos preparado para el futuro
 }
 
@@ -33,7 +34,8 @@ export const SERVICES: Service[] = [
     title: "Tienda de productos",
     description: "Lleve un obsequio con la primera compra.",
     tag: "Tienda Virtual",
-    whatsappMessage: "Hola Sebastian quiero comprar productos del Proyecto Oforce"
+    whatsappMessage: "Hola Sebastian quiero comprar productos del Proyecto Oforce",
+    url: "http://localhost:3001"
   },
   {
     id: "sc",

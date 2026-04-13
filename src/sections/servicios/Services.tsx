@@ -15,14 +15,31 @@ export default function Services() {
               <h3 className={styles.cardTitle}>{service.title}</h3>
               <p className={styles.cardDescription}>{service.description}</p>
              
-             <a 
-                href={generateWhatsAppLink(service.whatsappMessage)}
-                target="_blank" 
-                rel="noopener noreferrer"
-                className={styles.serviceButton}
-              >
-                Consultar Servicio
+            {/* Contenedor de Acciones Dobles */}
+            
+              <div className={styles.actions}>
+                {/* SI EXISTE URL, MUESTRA ESTE BOTÓN */}
+                {service.url && (
+                  <a 
+                    href={service.url}
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    className={styles.primaryButton}
+                  >
+                    Ver Proyecto
+                  </a>
+                )}
+
+                {/* WHATSAPP SIEMPRE APARECE */}
+                <a 
+                  href={generateWhatsAppLink(service.whatsappMessage)}
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className={styles.secondaryButton}
+                >
+                  WhatsApp
               </a>
+            </div>
             </div>
           ))}
         </div>
